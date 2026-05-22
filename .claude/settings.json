@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell([System.IO.File]::WriteAllText\\(\"d:\\\\hicheel\\\\ihugugdul\\\\Cluster\\\\cluster.r\", \"setwd\\(`\"d:/hicheel/ihugugdul/Cluster`\"\\)`nemp <- read.csv\\(`\"Employees.csv`\"\\)`nstr\\(emp\\)`n`n# Mor, baganii too shalgah`ncat\\(`\"Moriin too:`\", nrow\\(emp\\), `\"\\\\n`\"\\)`ncat\\(`\"Baganii too:`\", ncol\\(emp\\), `\"\\\\n`\"\\)`n`nkey_vars <- c\\(`\"Age`\", `\"MonthlyIncome`\", `\"PercentSalaryHike`\", `\"YearsAtCompany`\"\\)`ncat\\(`\"\\\\nSummary statistics:\\\\n`\"\\)`nprint\\(summary\\(emp[, key_vars]\\)\\)`n`ncat\\(`\"\\\\nDutuu utgiin too \\(baganaar\\):\\\\n`\"\\)`nprint\\(colSums\\(is.na\\(emp\\)\\)\\)`ncat\\(`\"\\\\nNiit dutuu utga:`\", sum\\(is.na\\(emp\\)\\), `\"\\\\n`\"\\)\", [System.Text.Encoding]::UTF8\\))",
+      "Bash(git commit *)"
+    ]
+  }
+}
